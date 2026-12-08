@@ -1,0 +1,1298 @@
+{
+  "date": "2026-12-07",
+  "collected_at": "2026-12-08T06:57:32.078306+00:00",
+  "stats": {
+    "total_articles": 160,
+    "sources_success": 22,
+    "sources_failed": 5,
+    "failed_sources": [
+      "naver-fe-news",
+      "import-ai",
+      "thesequence",
+      "geeknews",
+      "yozm-it"
+    ]
+  },
+  "articles": [
+    {
+      "title": "In the spotlight: The winners of Readymag Websites of the Year",
+      "url": "https://bit.ly/side-mag6",
+      "source_id": "sidebar",
+      "source_name": "Sidebar",
+      "category": "frontend",
+      "published": "2026-12-07T09:13:00+00:00"
+    },
+    {
+      "title": "Product design in an AI world",
+      "url": "https://hcokim.com/ai-design",
+      "source_id": "sidebar",
+      "source_name": "Sidebar",
+      "category": "frontend",
+      "published": "2026-12-07T09:12:01+00:00"
+    },
+    {
+      "title": "Polykatamari",
+      "url": "https://polykatamari.bisks.net/",
+      "source_id": "sidebar",
+      "source_name": "Sidebar",
+      "category": "frontend",
+      "published": "2026-12-07T09:11:24+00:00"
+    },
+    {
+      "title": "Designing Google for the AI era",
+      "url": "https://design.google/library/google-ai-era-visual-identity",
+      "source_id": "sidebar",
+      "source_name": "Sidebar",
+      "category": "frontend",
+      "published": "2026-12-07T09:10:52+00:00"
+    },
+    {
+      "title": "Every AI word of 2026",
+      "url": "https://armanckeser.com/writing/ai-words-2026",
+      "source_id": "sidebar",
+      "source_name": "Sidebar",
+      "category": "frontend",
+      "published": "2026-12-07T09:10:17+00:00"
+    },
+    {
+      "title": "ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き",
+      "url": "https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T23:30:05+00:00"
+    },
+    {
+      "title": "SOC2レポート取得にまつわるあれこれ",
+      "url": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T16:16:50+00:00"
+    },
+    {
+      "title": "僕の考える最強の競馬AI",
+      "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T15:33:08+00:00"
+    },
+    {
+      "title": "Laravel RustでHello Worldを表示するまでに詰まった4つのこと",
+      "url": "https://zenn.dev/ait/articles/laravel-rust-hello-world-pitfalls",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T14:15:15+00:00"
+    },
+    {
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T14:02:27+00:00"
+    },
+    {
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T12:27:56+00:00"
+    },
+    {
+      "title": "Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）",
+      "url": "https://zenn.dev/oymk/articles/689cb2a60f2a92",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T07:00:05+00:00"
+    },
+    {
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T06:00:05+00:00"
+    },
+    {
+      "title": "FlutterからReact Nativeへ。物流アプリのリプレイスを完走した話",
+      "url": "https://zenn.dev/hacobu/articles/a2db5330cde63e",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T04:28:23+00:00"
+    },
+    {
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T04:00:05+00:00"
+    },
+    {
+      "title": "もっと暇になろう。そして実験をしよう。",
+      "url": "https://zenn.dev/gennei/articles/c930a338308701",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T01:09:25+00:00"
+    },
+    {
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "source_id": "zenn",
+      "source_name": "Zenn",
+      "category": "frontend",
+      "published": "2026-12-07T00:00:08+00:00"
+    },
+    {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source_id": "mit-news-ai",
+      "source_name": "MIT News AI",
+      "category": "ai",
+      "published": "2026-12-07T09:00:00-05:00"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source_id": "mit-tech-review",
+      "source_name": "MIT Tech Review",
+      "category": "ai",
+      "published": "2026-12-07T18:28:21+00:00"
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source_id": "mit-tech-review",
+      "source_name": "MIT Tech Review",
+      "category": "ai",
+      "published": "2026-12-07T13:10:00+00:00"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source_id": "mit-tech-review",
+      "source_name": "MIT Tech Review",
+      "category": "ai",
+      "published": "2026-12-07T11:21:08+00:00"
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T23:56:19+00:00"
+    },
+    {
+      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T23:50:44+00:00"
+    },
+    {
+      "title": "Let's Make a Theremin",
+      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T23:45:13+00:00"
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T23:38:36+00:00"
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T21:20:41+00:00"
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T21:06:26+00:00"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T19:49:54+00:00"
+    },
+    {
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T19:11:24+00:00"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T18:46:09+00:00"
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T17:37:36+00:00"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T17:00:54+00:00"
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T16:54:26+00:00"
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T16:44:34+00:00"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T15:39:06+00:00"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source_id": "hacker-news-front",
+      "source_name": "Hacker News (프론트)",
+      "category": "general",
+      "published": "2026-12-07T15:19:41+00:00"
+    },
+    {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T14:32:15+00:00"
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T14:06:55+00:00"
+    },
+    {
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T13:02:00+00:00"
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T12:12:10+00:00"
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T11:35:17+00:00"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T10:46:20+00:00"
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T09:06:27+00:00"
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T08:43:46+00:00"
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T03:41:28+00:00"
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T03:31:52+00:00"
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "source_id": "hacker-news-best",
+      "source_name": "Hacker News (베스트)",
+      "category": "general",
+      "published": "2026-12-07T01:58:58+00:00"
+    },
+    {
+      "title": "SafeLine WAF: Self-Hosted Cloudflare Alternative for the AI Era",
+      "url": "https://dzone.com/articles/safeline-waf-self-hosted-cloudflare",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T20:47:55+00:00"
+    },
+    {
+      "title": "Layout-Aware Chunking for Enterprise RAG",
+      "url": "https://dzone.com/articles/rag-pdf-table-retrieval",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T20:00:00+00:00"
+    },
+    {
+      "title": "How to Give Each AI Agent Its Own Toolset With Docker MCP Gateway Profiles",
+      "url": "https://dzone.com/articles/docker-mcp-agent-toolsets",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T19:00:00+00:00"
+    },
+    {
+      "title": "Neo4j GraphRAG Python Package Feature Exploration",
+      "url": "https://dzone.com/articles/neo4j-graphrag-retrieval",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T18:00:00+00:00"
+    },
+    {
+      "title": "An Alert That Failed for 9 Weeks, and the PromQL Join That Fixed It",
+      "url": "https://dzone.com/articles/prometheus-alert-rule-failures",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+      "url": "https://dzone.com/articles/panorays-research-94-of-enterprises-still-have-ven",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T16:48:33+00:00"
+    },
+    {
+      "title": "PostgreSQL 19: Monitoring Lock Contention and Fast-Path Overflow With pg_stat_lock",
+      "url": "https://dzone.com/articles/postgresql-pg-stat-lock",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T16:00:00+00:00"
+    },
+    {
+      "title": "From a Web Vitals Callback to a Log Record: A Data Model for INP in OpenTelemetry",
+      "url": "https://dzone.com/articles/opentelemetry-inp-attribution",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T15:00:00+00:00"
+    },
+    {
+      "title": "Can Databricks Genie Help Data Engineers Investigate Data Quality Issues?",
+      "url": "https://dzone.com/articles/databricks-genie-investigate-data-quality",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T14:32:23+00:00"
+    },
+    {
+      "title": "5 JWT Expiry and Clock-Skew Bugs That Break Production Logins",
+      "url": "https://dzone.com/articles/jwt-expiration-bugs",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T14:00:00+00:00"
+    },
+    {
+      "title": "Rethinking the Pull Request for the Age of Coding Agents",
+      "url": "https://dzone.com/articles/ai-code-review-workflow",
+      "source_id": "dzone",
+      "source_name": "DZone",
+      "category": "general",
+      "published": "2026-12-07T13:00:00+00:00"
+    },
+    {
+      "title": "What Is Machine Unlearning And How It Works",
+      "url": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+      "source_id": "bytebytego",
+      "source_name": "ByteByteGo",
+      "category": "general",
+      "published": "2026-12-07T16:31:03+00:00"
+    },
+    {
+      "title": "Does your AI strategy depend on a 20-year-old scheduler? (Sponsor)",
+      "url": "https://runmyjobs.redwood.com/lp/cloud-workloads?sp=SR_3iaOy19THc1r-8nQnWHMO&amp;utm_source=tldr&amp;utm_medium=listing&amp;utm_campaign=tech_primary&amp;utm_content=header_ai_strategy_depend&amp;utm_term=2026-12-07",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "part of the RISE with SAP reference architecture",
+      "url": "https://www.redwood.com/resource/aws-step-functions-sap-orchestration/?sp=SR_3iaOy19THc1r-8nQnWHMO&utm_source=tldr&utm_medium=listing&utm_campaign=tech_primary&utm_content=Body_part_rise_sap_reference&utm_term=2026-12-07",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Schedule a RunMyJobs demo",
+      "url": "https://runmyjobs.redwood.com/lp/cloud-workloads?sp=SR_3iaOy19THc1r-8nQnWHMO&utm_source=tldr&utm_medium=listing&utm_campaign=tech_primary&utm_content=cta_schedule_runmyjobs_demo&utm_term=2026-12-07",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone (20 minute read)",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTU5NywiZXhwIjoxNzk3MjA0Mzk3LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.K-OlrfnMOI-MfSkcW0QaqqQBKnqzXMGU57PsNQcLB-M&amp;utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "OpenAI Tells Staff to Target Revenue as ‘North Star' Before IPO (6 minute read)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTYwNSwiZXhwIjoxNzk3MjA0NDA1LCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.NjAXkaNcgJl46A9Xo8zBYt0qQrcFzj4U0WHwmXxRMno&amp;utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "AI Makes Breakthroughs in Cryptography (47 minute read)",
+      "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "The smooth 4d Poincaré conjecture is apparently false! (2 minute read)",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "One export rule cost Nvidia $5.5B. Did you hold it? (Sponsor)",
+      "url": "https://join.sabcor.co/?utm_source=tldr&amp;utm_medium=newsletter&amp;utm_campaign=Secondary12072026",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Try the free demo.",
+      "url": "https://join.sabcor.co/?utm_source=tldr&utm_medium=newsletter&utm_campaign=Secondary12072026",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "The first beta of Android 18 (13 minute read)",
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "I Am a Factory Worker Now (11 minute read)",
+      "url": "https://www.michalprzadka.com/blog/factory-worker?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "The slop machine is a great editor (8 minute read)",
+      "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "The Two Frontiers of Intelligence (10 minute read)",
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "PolyAI's Wren builds your voice agent. (Sponsor)",
+      "url": "https://poly.ai/lp/builders?utm_campaign=tldr_1207&amp;utm_source=tldr&amp;utm_medium=newsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "AI agents are holiday shopping. Is your product on their list? (Sponsor)",
+      "url": "https://zeroclick.ai/?utm_source=tldr&amp;utm_medium=sponsored&amp;utm_campaign=tldr120726&amp;utm_content=chatgpt-wallet&amp;utm_id=lynip7lxd7&amp;sp=gi_z9VyYFg-TYKQ223NkQfD0",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Get Started For Free",
+      "url": "https://zeroclick.ai/?utm_source=tldr&utm_medium=sponsored&utm_campaign=tldr120726&utm_content=chatgpt-wallet&utm_id=lynip7lxd7&sp=gi_z9VyYFg-TYKQ223NkQfD0",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Local models are good enough now (4 minute read)",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Approaching security as risks accelerate (13 minute read)",
+      "url": "https://lethain.com/security-strategy/?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "The Death and Rebirth of MCP (8 minute read)",
+      "url": "https://danicat.dev/posts/the-death-and-rebirth-of-mcp/?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Chrome will stop trusting popular HTTPS certificates in March (2 minute read)",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls (7 minute read)",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&amp;reflink=desktopwebshare_permalink&amp;utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them (6 minute read)",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb?utm_source=tldrnewsletter",
+      "source_id": "tldr-tech",
+      "source_name": "TLDR Tech",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "What do Cursor, OpenAI, Anthropic, SpaceX, Entire, Airbnb, Nvidia, Uber, and Meta SI have in common? (Sponsor)",
+      "url": "https://buildkite.com/home/?utm_source=TLDR&amp;utm_medium=newsletter&amp;utm_campaign=2026-09-02_Primary_Buildkite&amp;utm_content=header_what_cursor_openai&amp;sp=rUOVskMSFkhCHt5MkLFodD0q",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Kick the tires →",
+      "url": "https://buildkite.com/pricing/?bk_pid=20260522-TLD-PRI-primary-trial&utm_source=tldr&utm_medium=newsletter&utm_campaign=tldr-2026-05-22&utm_content=primary-trial_cta_building_cta_kick_tires_cta_kick_tires&utm_id=20260522-TLD-PRI-primary-trial&sp=rUOVskMSFkhCHt5MkLFodD0q",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Event Timing saw a 208 ms click. WebMCP left zero entries (9 minute read)",
+      "url": "https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "How React Fiber Works (5 minute read)",
+      "url": "https://www.bengubler.com/posts/2026-12-05-react-fiber-architecture?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "How to build a Claude Code harness with hooks and tests (24 minute read)",
+      "url": "https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests/?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Every framework should ship agent skills (10 minute read)",
+      "url": "https://flaviocopes.com/framework-agent-skills?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Design systems as infrastructure (3 minute read)",
+      "url": "https://writing.mariusz.cc/design-systems-as-infrastructure?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them (6 minute read)",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Your AI software factory shouldn't stop at deploy (Sponsor)",
+      "url": "https://launchdarkly.com/guides/the-ai-software-factory-doesnt-end-at-deploy/?utm_source=tldrdev&amp;utm_medium=newsletter&amp;utm_campaign=sf-fctry&amp;utm_term=secondary&amp;utm_content=playbook-bc",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Get the guide",
+      "url": "https://launchdarkly.com/guides/the-ai-software-factory-doesnt-end-at-deploy/?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=sf-fctry&utm_term=secondary&utm_content=playbook-bc",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Announcing joins and aggregations in TablesDB (12 minute read)",
+      "url": "https://appwrite.io/blog/post/announcing-tablesdb-joins-and-aggregations?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Ember 7.4 Released (5 minute read)",
+      "url": "https://blog.emberjs.com/ember-released-7-4?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Void adds Workflows (1 minute read)",
+      "url": "https://threadreaderapp.com/thread/2129132962159427721.html?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Catch token misuse with Agent Anomaly Detection (5 minute read)",
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling (6 minute read)",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust? (6 minute read)",
+      "url": "https://github.com/eslint/eslint/discussions/21626?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Domains, hosting, and email. One programmable workflow. (Sponsor)",
+      "url": "https://developer.godaddy.com/en/docs/api-users?utm_source=tldrdev&amp;utm_medium=newsletter&amp;utm_campaign=explore&amp;utm_id=quicklinks",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Explore the APIs",
+      "url": "https://developer.godaddy.com/en/docs/api-users?utm_source=tldrdev&utm_medium=newsletter&utm_campaign=explore&utm_id=quicklinks",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Rust WASM crashed when calling key on a KeyboardEvent (2 minute read)",
+      "url": "https://artificialworlds.net/blog/2026/12/06/rust-wasm-crashes-on-key?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "unslop-anything (GitHub Repo)",
+      "url": "https://github.com/erkamyaman/unslop-anything?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "I want more granular Appearance settings in browsers (9 minute read)",
+      "url": "https://smagin.fyi/posts/accessibility?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "RAEA (GitHub Repo)",
+      "url": "https://github.com/shinyobjectz/raea?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "tinybrowser (GitHub Repo)",
+      "url": "https://github.com/tinybrowser-dev/tinybrowser?utm_source=tldrdev",
+      "source_id": "tldr-webdev",
+      "source_name": "TLDR WebDev",
+      "category": "frontend",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "\"Where Did My Tokens Go?\" - watch CJ Avilla from Anthropic debug with Sentry (Sponsor)",
+      "url": "https://sentry.io/resources/claude-otel-workshop/?utm_source=tldr&amp;utm_medium=paid-community&amp;utm_campaign=agenttracing-fy27q4-anthropicworkshop&amp;utm_content=newsletter-ai-primary-ondemand-register_header_where_my_tokens&amp;utm_term=2026-12-07",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "found an old project still burning tokens",
+      "url": "https://sentry.io/resources/claude-otel-workshop/?utm_source=tldr&utm_medium=paid-community&utm_campaign=agenttracing-fy27q4-anthropicworkshop&utm_content=newsletter-ai-primary-ondemand-register_Body_found_old_project_still&utm_term=2026-12-07",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "recorded workshop (ungated)",
+      "url": "https://sentry.io/resources/claude-otel-workshop/?utm_source=tldr&utm_medium=paid-community&utm_campaign=agenttracing-fy27q4-anthropicworkshop&utm_content=newsletter-ai-primary-ondemand-register_Body_recorded_workshop_ungated&utm_term=2026-12-07",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Watch the recorded workshop - no email required",
+      "url": "https://sentry.io/resources/claude-otel-workshop/?utm_source=tldr&utm_medium=paid-community&utm_campaign=agenttracing-fy27q4-anthropicworkshop&utm_content=newsletter-ai-primary-ondemand-register_cta_watch_recorded_workshop&utm_term=2026-12-07",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "OpenAI and Anthropic Joint Statement on Cryptography (2 minute read)",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says (1 minute read)",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Benchmarking the benchmarks (37 minute read)",
+      "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Inference Routing (30 minute read)",
+      "url": "https://ss.ekzhang.com/p/inference-routing?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier (17 minute read)",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "For teams running SAP + AWS processes, the hardest part is the handoff (Sponsor)",
+      "url": "https://www.redwood.com/resource/aws-step-functions-sap-orchestration/?utm_source=tldr&amp;utm_medium=listing&amp;utm_campaign=ai_secondary&amp;sp=h1475RQLg2B2-o2h4Spbri9s",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Read the ungated guide",
+      "url": "https://www.redwood.com/resource/aws-step-functions-sap-orchestration/?utm_source=tldr&utm_medium=listing&utm_campaign=ai_secondary&sp=h1475RQLg2B2-o2h4Spbri9s",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "schedule an AWS orchestration demo",
+      "url": "https://runmyjobs.redwood.com/lp/aws-orchestration?utm_source=tldr&utm_medium=listing&utm_campaign=ai_secondary&sp=h1475RQLg2B2-o2h4Spbri9s",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Google DeepMind's Formal Papers (GitHub Repo)",
+      "url": "https://github.com/google-deepmind/formal-papers?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (12 minute read)",
+      "url": "https://microsoft.github.io/FreeHand/?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "OpenAI Preprint Claims to Disprove Smooth Poincaré Conjecture (GitHub Repo)",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "OpenAI Is Restricting Independent Evaluators, Apollo Says (4 minute read)",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Juice (Website)",
+      "url": "https://tryjuice.ai/manifesto?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Going viral shouldn't mean going down (Sponsor)",
+      "url": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.458219085;dc_trk_aid=652494889;dc_trk_cid=266009823;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Scale with Azure →",
+      "url": "https://links.tldrnewsletter.com/JJdAMq",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "50% off DeepSeek V4.1 Flash 1017 - API (Sponsor)",
+      "url": "https://verda.com/models/deepseek-v4-1-flash?utm_source=tldr&amp;utm_medium=email&amp;utm_campaign=tldr_inference_q4_2026&amp;utm_content=quicklinks_20261203_headline",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Try model API →",
+      "url": "https://verda.com/models/deepseek-v4-1-flash?utm_source=tldr&utm_medium=email&utm_campaign=tldr_inference_q4_2026&utm_content=quicklinks_20261203_cta",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Training reasoning models without annotated rationales (7 minute read)",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Higgs Realtime 1.5: smarter, faster, cheaper (9 minute read)",
+      "url": "https://www.boson.ai/blog/higgs-realtime-1-5?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Colossus 2 (1 minute read)",
+      "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Intelligence as a Resource (1 minute read)",
+      "url": "https://arxiv.org/abs/2612.04545?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "The Case for AI Systems Engineering (8 minute read)",
+      "url": "https://latent.space/p/aisys/?utm_source=tldrai",
+      "source_id": "tldr-ai",
+      "source_name": "TLDR AI",
+      "category": "ai",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "코드로 디자인했더니, 개발도 맡기게 됐습니다잡코리아2026년 12월 7일아키텍처코드로 디자인했더니, 개발도 맡기게 됐습니다작업 공간의 경계를 재설계하고 검사로 의존성 규칙을 강제했습니다. 별도 서버에서 AI가 작은 확정 작업의 PR 초안을 만들도록 자동화했습니다.#API#디자인 시스템5900",
+      "url": "https://www.velopers.kr/post/11315",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "농심NDS2026년 12월 7일AIre:Invent 2026 키노트 리뷰: 에이전트가 슈퍼 유저가 됐다 – AWS re:Invent 2026 현장 리뷰AWS re:Invent 2026 CEO 키노트의 에이전트 중심 인프라·데이터·추론 발표를 정리했습니다. 데이터 맥락과 비용 통제, 오픈 웨이트 모델 선택의 중요성을 살펴봤습니다.#AWS#AI 에이전트1800",
+      "url": "https://www.velopers.kr/post/11304",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "모든 임직원을 위한 Copilot, 생산성 도약은 Copilot Studio메가존클라우드2026년 12월 7일AI모든 임직원을 위한 Copilot, 생산성 도약은 Copilot StudioMicrosoft Copilot 제품군을 일상 생산성과 특정 업무 혁신 관점으로 구분했습니다. 업무 특성에 맞는 Copilot Studio Harness와 비용 평가 기준을 제안했습니다.#LLM#MCP1300",
+      "url": "https://www.velopers.kr/post/11303",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "CSLEE2026년 12월 7일아키텍처업무 문제에서 기술적 해결 방안까지: 네트워크 분석 서비스 설계수사 자료와 목적에 맞춰 네트워크 분석을 설계하는 과정을 설명했습니다. 템플릿과 직접 구성형 환경으로 사용자별 분석 부담을 줄이는 방안을 제시합니다.#workflow1100",
+      "url": "https://www.velopers.kr/post/11297",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "AWS2026년 12월 6일AIAmazon Bedrock AgentCore Runtime과 Kiro로 CloudWatch 알람에서 수정 PR 만들기까지 자동화하기AgentCore Runtime과 Kiro로 CloudWatch 알람부터 RCA 보고서·수정 PR 생성까지 자동화했습니다.\nALB 헬스체크 경로 장애를 배포 기록과 연결하고, 운영자 검토 후 복구를 확인했습니다.#Amazon Bedrock AgentCore#CloudWatch800",
+      "url": "https://www.velopers.kr/post/11301",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "AWS2026년 12월 6일AIAWS 환경에서 Physical AI 모델 구축하기 – (2) 모델 학습Physical AI 정책의 SFT·RL·world model 학습 방식과 VLA/WFM/WAM 역할을 설명했습니다. 학습 규모별 AWS 인프라와 closed-loop 평가·GPU 선택 기준을 제시했습니다.#AWS#VLA400",
+      "url": "https://www.velopers.kr/post/11302",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "[SNR310] A leader’s guide to what your board must know about AI (and shouldn’t)베스핀글로벌2026년 12월 4일AI[SNR310] A leader’s guide to what your board must know about AI (and shouldn’t)AI 이사회 거버넌스를 활동 지표가 아닌 성과·책임·통제 중심으로 전환하는 방법을 정리했습니다.\n중단 결정, 책임자 지정, 롤백 체계와 Human-in-the-loop 적용 기준을 제시합니다.#AI 에이전트#거버넌스800",
+      "url": "https://www.velopers.kr/post/11283",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "[SNR320] A leader’s guide to what separates AI leaders from the rest베스핀글로벌2026년 12월 4일AI[SNR320] A leader’s guide to what separates AI leaders from the restAI 선도 조직의 실제 운영 사례를 바탕으로 개발 이후의 의사결정·조율 병목을 짚었습니다. 에이전트 통제와 가치 측정, 소규모 실험 확산 방식을 제안합니다.#AI 에이전트#AI 거버넌스600",
+      "url": "https://www.velopers.kr/post/11284",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "[KEY005] Technical Innovations Keynote베스핀글로벌2026년 12월 4일AI[KEY005] Technical Innovations KeynoteAWS 키노트에서 에이전트 AI를 위한 데이터센터·칩·네트워크·스토리지 혁신을 정리했습니다. 공동 설계와 공급망 보안으로 작업당 비용·속도 개선 방향을 소개합니다.#AWS#AI 에이전트400",
+      "url": "https://www.velopers.kr/post/11285",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "Cloudflare2026년 12월 4일AI포스트 퀀텀 암호화는 여전히 안전합니다Anthropic의 이론적 양자 알고리즘이 ML-KEM·ML-DSA의 즉각적 위협은 아니라고 설명했습니다. 필요한 양자 하드웨어와 계산량이 비현실적이며, 포스트 퀀텀 전환을 지속합니다.#양자 컴퓨팅#암호화2800",
+      "url": "https://www.velopers.kr/post/11275",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "이번 온콜은 누구예요?잡코리아2026년 12월 4일AI이번 온콜은 누구예요?Slack 제보의 관련 코드와 담당 팀을 찾아 초기 조사를 돕는 AI 온콜봇을 소개했습니다. 코드 버전 고정, 스레드 확인, 동료 피드백 반영으로 조사 신뢰성을 관리했습니다.#AI 에이전트#Slack4300",
+      "url": "https://www.velopers.kr/post/11276",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "토스2026년 12월 4일기타그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?대출 약관을 한 장의 문서 위에서 읽는 인터랙션으로 재설계했습니다. 탭 횟수는 늘었지만 전환율은 4.6%p 상승했습니다.#UI/UX#design3400",
+      "url": "https://www.velopers.kr/post/11292",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "[상품 소개] 제로 트러스트 보안의 시작, Secure Access 출시네이버 클라우드 플랫폼2026년 12월 4일기타[상품 소개] 제로 트러스트 보안의 시작, Secure Access 출시재택근무·외부 협업 환경의 접근 보안 과제를 제로 트러스트 관점에서 소개했습니다. 사용자와 기기를 지속 검증하고 최소 권한을 부여하는 Secure Access 출시 소식입니다.#사이버보안#제로트러스트1700",
+      "url": "https://www.velopers.kr/post/11291",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "[SNR309] A Leader’s Guide to Why Agentic AI Just Made Your Data Problem Urgent베스핀글로벌2026년 12월 4일AI[SNR309] A Leader’s Guide to Why Agentic AI Just Made Your Data Problem UrgentAI 에이전트 시대에 필요한 데이터 제품·컨텍스트·거버넌스 전략을 정리했습니다. AWS 사례로 정확도 향상과 데이터 요청 감소 효과를 소개했습니다.#Agentic AI#AI 에이전트400",
+      "url": "https://www.velopers.kr/post/11286",
+      "source_id": "velopers",
+      "source_name": "Velopers",
+      "category": "general",
+      "published": null
+    },
+    {
+      "title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "bitcoin/bitcoin: Bitcoin Core integration/staging tree",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "thesysdev/openui: The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "jesdga95/basalt: Local inference engine optimized for NVIDIA Blackwell",
+      "url": "https://github.com/jesdga95/basalt",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "jundot/omlx: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "url": "https://github.com/jundot/omlx",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "lukasz-madon/awesome-remote-job: A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "flectar/mail: Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "url": "https://github.com/flectar/mail",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "jackwener/OpenCLI: Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "avelino/awesome-go: A curated list of awesome Go frameworks, libraries and software",
+      "url": "https://github.com/avelino/awesome-go",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "tt-a1i/archify: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "url": "https://github.com/tt-a1i/archify",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    },
+    {
+      "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source_id": "github-trending",
+      "source_name": "GitHub Trending",
+      "category": "general",
+      "published": "2026-12-07T06:57:19.520820+00:00"
+    }
+  ]
+}
